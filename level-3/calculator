@@ -1,0 +1,20 @@
+def add(a, b): return a + b
+def sub(a, b): return a - b
+def mul(a, b): return a * b
+def div(a, b): return a / b
+
+print("--- Mini Calculator ---")
+num1 = float(input("First number: "))
+num2 = float(input("Second number: "))
+op = input("Choose (+, -, *, /): ")
+
+if op == "+":
+    print("Result:", add(num1, num2))
+elif op == "-":
+    print("Result:", sub(num1, num2))
+elif op == "*":
+    print("Result:", mul(num1, num2))
+elif op == "/":
+    print("Result:", div(num1, num2))
+else:
+    print("Invalid operator!")

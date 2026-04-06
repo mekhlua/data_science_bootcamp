@@ -1,0 +1,7 @@
+def reverse_string():
+    text = input("Enter a word: ")
+    # [start:stop:step] -1 means start from the end and go backwards
+    reversed_text = text[::-1]
+    print(f"The reverse is: {reversed_text}")
+
+reverse_string()
